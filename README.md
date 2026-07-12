@@ -2,24 +2,32 @@
 
 > Money that finally makes sense.
 
-A concept client site — part of the [Nathan AI Solutions](https://github.com/Nayphilim) portfolio,
-showcasing a production-quality build in a specific modern stack.
+A concept personal-finance app marketing site — part of the
+[Nathan AI Solutions](https://github.com/Nayphilim) portfolio.
 
-**Stack:** React Router 7
+**Stack:** React Router 7 (framework mode, prerendered), TypeScript.
 
 ## About
 
-A calm personal-finance app marketing site — a scroll-synced device mockup that cross-fades between app screens, count-up stats, and a trust-first security section. Modern fintech.
+A calm fintech landing page. The hero balance counts up on load with floating stat chips; as you
+scroll the feature section, a sticky phone cross-fades between three app screens (accounts →
+budgets → goals) driven by which feature block is in view. Reviews, a security grid, and a
+QR download CTA round it out. Prerendered to static HTML by React Router, then hydrated. No
+photography — the device UI is all CSS.
 
-## Status
+## Develop
 
-🚧 **In progress.** This repository is initialised; the full build lands in its portfolio
-phase. The live demo will be linked here once deployed.
+```bash
+npm install
+make dev      # React Router dev server (http://localhost:5173)
+make lint     # typegen + tsc + prettier
+make test     # vitest (count-up + screen-state logic)
+make build    # prerendered static build → build/client/
+```
 
 ## Notes
 
-- The brand, copy, and imagery are fictional concept work created for portfolio purposes.
-- Any photography is used under the Unsplash license and credited in `CREDITS.md`.
+- Brand, copy, and imagery are fictional concept work for portfolio purposes; not a real product.
 
 ## License
 
