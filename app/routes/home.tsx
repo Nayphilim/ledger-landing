@@ -166,6 +166,7 @@ export default function Home() {
           <span style={{ fontSize: 16, fontWeight: 700 }}>APP™</span>
         </button>
         <div
+          className="nav-links"
           style={{ display: "flex", gap: 26, fontSize: 14, color: "var(--muted)", fontWeight: 500 }}
         >
           <button className="lnk" onClick={() => scrollToId("features")}>
