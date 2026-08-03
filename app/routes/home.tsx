@@ -166,6 +166,7 @@ export default function Home() {
           <span style={{ fontSize: 16, fontWeight: 700 }}>APP™</span>
         </button>
         <div
+          className="nav-links"
           style={{ display: "flex", gap: 26, fontSize: 14, color: "var(--muted)", fontWeight: 500 }}
         >
           <button className="lnk" onClick={() => scrollToId("features")}>
@@ -286,106 +287,6 @@ export default function Home() {
               position: "relative",
             }}
           >
-            <div
-              style={{
-                position: "absolute",
-                top: 96,
-                left: "6%",
-                background: "#fff",
-                border: "1px solid var(--line)",
-                borderRadius: 999,
-                padding: "10px 16px",
-                display: "flex",
-                gap: 8,
-                alignItems: "center",
-                boxShadow: "0 12px 32px rgba(23,24,26,0.1)",
-                animation: "chipPop 0.6s cubic-bezier(0.34,1.56,0.64,1) 1.3s both",
-                zIndex: 2,
-              }}
-            >
-              <span
-                style={{
-                  width: 24,
-                  height: 24,
-                  borderRadius: "50%",
-                  background: "var(--mint-lt)",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  fontSize: 11,
-                  color: "var(--mint-dk)",
-                }}
-              >
-                ↑
-              </span>
-              <div style={{ display: "flex", flexDirection: "column", lineHeight: 1.25 }}>
-                <span style={{ fontSize: 11.5, fontWeight: 700 }}>Round-up saved</span>
-                <span style={{ fontSize: 10.5, color: "var(--mint-dk)", fontWeight: 600 }}>
-                  +£0.42 → Japan
-                </span>
-              </div>
-            </div>
-            <div
-              style={{
-                position: "absolute",
-                top: 250,
-                right: "4%",
-                background: "#fff",
-                border: "1px solid var(--line)",
-                borderRadius: 999,
-                padding: "10px 16px",
-                display: "flex",
-                gap: 8,
-                alignItems: "center",
-                boxShadow: "0 12px 32px rgba(23,24,26,0.1)",
-                animation: "chipPop 0.6s cubic-bezier(0.34,1.56,0.64,1) 1.7s both",
-                zIndex: 2,
-              }}
-            >
-              <span
-                style={{
-                  width: 24,
-                  height: 24,
-                  borderRadius: "50%",
-                  background: "var(--mint)",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  fontSize: 11,
-                  color: "#fff",
-                }}
-              >
-                ✓
-              </span>
-              <div style={{ display: "flex", flexDirection: "column", lineHeight: 1.25 }}>
-                <span style={{ fontSize: 11.5, fontWeight: 700 }}>Rent paid</span>
-                <span style={{ fontSize: 10.5, color: "var(--faint)" }}>Right on time</span>
-              </div>
-            </div>
-            <div
-              style={{
-                position: "absolute",
-                top: 390,
-                left: "10%",
-                background: "var(--ink)",
-                color: "#fff",
-                borderRadius: 999,
-                padding: "10px 16px",
-                display: "flex",
-                gap: 8,
-                alignItems: "center",
-                boxShadow: "0 12px 32px rgba(23,24,26,0.2)",
-                animation: "chipPop 0.6s cubic-bezier(0.34,1.56,0.64,1) 2.1s both",
-                zIndex: 2,
-              }}
-            >
-              <div style={{ display: "flex", flexDirection: "column", lineHeight: 1.25 }}>
-                <span style={{ fontSize: 11.5, fontWeight: 700 }}>Safe to spend</span>
-                <span style={{ fontSize: 10.5, color: "var(--mint)", fontWeight: 700 }}>
-                  £341 this week
-                </span>
-              </div>
-            </div>
             <div
               style={{
                 width: 260,
